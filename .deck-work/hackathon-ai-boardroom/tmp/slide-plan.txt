@@ -1,0 +1,38 @@
+Mode: create
+Audience: hackathon judges, sponsors, technical evaluators
+Goal: demonstrate a working, differentiated, result-driven agentic AI product
+Slide count: 10, widescreen 16:9
+
+Design system
+- Dominant background: deep near-black green #07100B
+- Panels: #0E1812 and #132119
+- Primary accent: NVIDIA green #76B900
+- Secondary accents: cyan #55C2FF, violet #B38CFF, amber #F2C94C, coral #FF786B
+- Primary text: #F0F6F2; secondary text: #9FB1A5
+- Heading font: Aptos Display; body font: Aptos; KPI font: Aptos Display
+- Cover title 58px; slide titles 34px; card headings 20px; body 17px; KPI 48-64px
+- Consistent 56px page margins, thin green top rule, slide number footer
+
+Story
+1. Cover: AI Boardroom — stress-test strategic decisions before reality does
+2. Problem: enterprise decisions are slow, siloed, and difficult to challenge
+3. Solution: evidence-first multi-agent boardroom
+4. Product workflow: company resolution → research → review → debate → recommendation → human decision
+5. Differentiation: frozen evidence plus adversarial debate creates auditable reasoning
+6. Live case study: NVIDIA managed agent platform launch question
+7. Results: 15 sources, 11 claims, 5 NVIDIA NIM agents, 1 debate, 85.8-second analysis, Limited Launch recommendation
+8. Technical architecture: React/FastAPI/SQLite, Firecrawl, NVIDIA NIM, typed schemas, SSE
+9. Trust and resilience: citations, prompt-injection filtering, qualitative mode, retries, fallbacks, human approval
+10. Impact and roadmap: generalize templates and enterprise data connectors; closing pitch
+
+Visual grammar
+- Cover uses a central council/orbit diagram.
+- Problem uses three large cost cards and a broken linear workflow.
+- Solution uses a before/after flow.
+- Workflow uses six connected stages.
+- Differentiation uses a two-column “ordinary chatbot vs AI Boardroom” comparison.
+- Case study uses a board memo layout with three options.
+- Results uses KPI tiles and a native bar chart.
+- Architecture uses editable layered diagram and connectors.
+- Trust uses a shield/risk-control matrix.
+- Closing uses a large outcome statement and roadmap bands.

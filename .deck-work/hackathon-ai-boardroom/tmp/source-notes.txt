@@ -1,0 +1,22 @@
+Source 1: User-provided project concept and implementation plan.
+Supports: problem framing, five specialist agents, Strategy judge, debate phase, human decision.
+
+Source 2: Local application README and source code, AI Boardroom repository.
+Supports: Firecrawl research, identity confirmation, research approval, three decision templates, FastAPI/React/SQLite/SSE architecture, deterministic calculators, citation validation, qualitative mode.
+
+Source 3: Verified local live run ID 7994086e-6b32-4823-b2f3-cfcd6cdc30c3, executed June 19, 2026.
+Supports: NVIDIA product-launch question, 15 selected sources, 11 claims, 5 completed NVIDIA NIM agents, 1 challenge and rebuttal, recommendation “Limited launch,” conditional strength, scorecard values 27.55 / 8.24 / 6.54, persisted conditional executive decision, 85.8-second analysis.
+
+Source 4: NVIDIA NIM model card.
+URL: https://build.nvidia.com/nvidia/llama-3_3-nemotron-super-49b-v1_5/modelcard
+Supports: Llama 3.3 Nemotron Super 49B v1.5 model and hosted NVIDIA NIM usage.
+
+Source 5: NVIDIA NeMo Agent Toolkit repository and documentation.
+URLs: https://github.com/NVIDIA/NeMo-Agent-Toolkit and https://docs.nvidia.com/nemo/agent-toolkit/latest/
+Supports: NVIDIA-native agent workflow positioning, tools, evaluation, and observability.
+
+Source 6: Firecrawl Search documentation.
+URL: https://docs.firecrawl.dev/features/search
+Supports: search-first web research and selective scraping.
+
+No external logos or screenshots are used. All visuals are editable native presentation shapes and charts.

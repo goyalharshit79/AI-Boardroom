@@ -1,0 +1,336 @@
+{"kind":"deck","id":"pr/yzl7kv","name":"Deck"}
+{"kind":"layout","layoutId":"c7f61c40-b613-48d0-a9e8-81167b84a56e","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"82fa0148-1d34-4965-b7d3-9dc047286af0","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/dti9z3","slide":1,"title":"NVIDIA AGENTIC AI · HACKATHON","textShapes":20}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":1,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":1,"text":"NVIDIA AGENTIC AI · HACKATHON","textPreview":"NVIDIA AGENTIC AI · HACKATHON","textChars":29,"textLines":1,"bbox":[56,48,250,28]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":1,"text":"AI Boardroom","textPreview":"AI Boardroom","textChars":12,"textLines":1,"bbox":[56,123,650,82]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":1,"text":"Stress-test strategic decisions\nbefore reality does.","textPreview":"Stress-test strategic decisions | before reality does.","textChars":52,"textLines":2,"bbox":[56,210,650,126]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":1,"text":"An evidence-first multi-agent workflow that researches, debates, and recommends — while keeping the human accountable.","textPreview":"An evidence-first multi-agent workflow that researches, debates, and recommends — while keeping the human accountable.","textChars":118,"textLines":1,"bbox":[56,357,610,88]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":1,"text":"WORKING MVP","textPreview":"WORKING MVP","textChars":11,"textLines":1,"bbox":[56,488,145,42]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":1,"text":"React · FastAPI · Firecrawl · NVIDIA NIM · SQLite","textPreview":"React · FastAPI · Firecrawl · NVIDIA NIM · SQLite","textChars":49,"textLines":1,"bbox":[218,489,450,40]}
+{"kind":"shape","id":"sh/crmhk3q5","slide":1,"bbox":[795,108,360,360]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":1,"bbox":[850,163,250,250]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":1,"text":"STRATEGY","textPreview":"STRATEGY","textChars":8,"textLines":1,"bbox":[920,233,110,110]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":1,"text":"F","textPreview":"F","textChars":1,"textLines":1,"bbox":[808,146,54,54]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":1,"text":"C","textPreview":"C","textChars":1,"textLines":1,"bbox":[1084,155,54,54]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":1,"text":"M","textPreview":"M","textChars":1,"textLines":1,"bbox":[1126,323,54,54]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":1,"text":"O","textPreview":"O","textChars":1,"textLines":1,"bbox":[980,428,54,54]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":1,"text":"R","textPreview":"R","textChars":1,"textLines":1,"bbox":[779,341,54,54]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":1,"text":"Finance","textPreview":"Finance","textChars":7,"textLines":1,"bbox":[778,201,110,24]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":1,"text":"Customer","textPreview":"Customer","textChars":8,"textLines":1,"bbox":[1067,210,120,24]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":1,"text":"Market","textPreview":"Market","textChars":6,"textLines":1,"bbox":[1100,380,110,24]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":1,"text":"Operations","textPreview":"Operations","textChars":10,"textLines":1,"bbox":[951,485,120,24]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":1,"text":"Risk","textPreview":"Risk","textChars":4,"textLines":1,"bbox":[760,397,90,24]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":1,"text":"Research → Debate → Recommendation","textPreview":"Research → Debate → Recommendation","textChars":34,"textLines":1,"bbox":[796,551,360,30]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":1,"text":"AI Boardroom | Hackathon submission","textPreview":"AI Boardroom | Hackathon submission","textChars":35,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/bat47y1k","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/dti9z3","slide":1,"text":""}
+{"kind":"slide","id":"sl/onddwm","slide":2,"title":"PROBLEM","textShapes":17}
+{"kind":"shape","id":"sh/t47y1kre","slide":2,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":2,"text":"PROBLEM","textPreview":"PROBLEM","textChars":7,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":2,"text":"High-stakes decisions still move at the speed of meetings","textPreview":"High-stakes decisions still move at the speed of meetings","textChars":57,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":2,"text":"Enterprise strategy is fragmented across departments, documents, and conflicting incentives.","textPreview":"Enterprise strategy is fragmented across departments, documents, and conflicting incentives.","textChars":92,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"textbox","id":"sh/tcj6tova","slide":2,"text":"WEEKS","textPreview":"WEEKS","textChars":5,"textLines":1,"bbox":[56,190,230,118]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":2,"text":"to coordinate cross-functional feedback","textPreview":"to coordinate cross-functional feedback","textChars":39,"textLines":1,"bbox":[72,276,198,50]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":2,"text":"SILOS","textPreview":"SILOS","textChars":5,"textLines":1,"bbox":[314,190,230,118]}
+{"kind":"textbox","id":"sh/032lszqt","slide":2,"text":"Finance, customer, operations, legal and market data disagree","textPreview":"Finance, customer, operations, legal and market data disagree","textChars":61,"textLines":1,"bbox":[330,268,198,62]}
+{"kind":"textbox","id":"sh/tovahoza","slide":2,"text":"BLIND SPOTS","textPreview":"BLIND SPOTS","textChars":11,"textLines":1,"bbox":[572,190,230,118]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":2,"text":"Downstream consequences surface after capital is committed","textPreview":"Downstream consequences surface after capital is committed","textChars":58,"textLines":1,"bbox":[588,268,198,62]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":2,"text":"TODAY'S WORKFLOW","textPreview":"TODAY'S WORKFLOW","textChars":16,"textLines":1,"bbox":[56,380,220,24]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":2,"text":"Proposal","textPreview":"Proposal","textChars":8,"textLines":1,"bbox":[56,430,180,76]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":2,"bbox":[246,466,48,4]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":2,"bbox":[290,460,18,16]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":2,"text":"Department reports","textPreview":"Department reports","textChars":18,"textLines":1,"bbox":[306,430,240,76]}
+{"kind":"shape","id":"sh/3ex0nuxc","slide":2,"bbox":[556,466,48,4]}
+{"kind":"shape","id":"sh/at47y1kr","slide":2,"bbox":[600,460,18,16]}
+{"kind":"textbox","id":"sh/loj2t83i","slide":2,"text":"More meetings","textPreview":"More meetings","textChars":13,"textLines":1,"bbox":[616,430,180,76]}
+{"kind":"shape","id":"sh/w3m94fu1","slide":2,"bbox":[806,466,48,4]}
+{"kind":"shape","id":"sh/s72x4nap","slide":2,"bbox":[850,460,18,16]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":2,"text":"Executive guess","textPreview":"Executive guess","textChars":15,"textLines":1,"bbox":[866,430,180,76]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":2,"bbox":[56,557,1168,70]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":2,"text":"The missing capability: stress-test one decision across every function — simultaneously, adversarially, and with evidence.","textPreview":"The missing capability: stress-test one decision across every function — simultaneously, adversarially, and with evidence.","textChars":122,"textLines":1,"bbox":[86,568,1108,48]}
+{"kind":"textbox","id":"sh/sji5snel","slide":2,"text":"Problem framing: user concept and implemented workflow","textPreview":"Problem framing: user concept and implemented workflow","textChars":54,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/onddwm","slide":2,"text":""}
+{"kind":"slide","id":"sl/4kffzu","slide":3,"title":"SOLUTION","textShapes":25}
+{"kind":"shape","id":"sh/29gr2p8n","slide":3,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/d0z61032","slide":3,"text":"SOLUTION","textPreview":"SOLUTION","textChars":8,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":3,"text":"Replace the chatbot with a digital boardroom","textPreview":"Replace the chatbot with a digital boardroom","textChars":44,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":3,"text":"AI Boardroom converts a strategic question into a researched, challenged, and auditable recommendation.","textPreview":"AI Boardroom converts a strategic question into a researched, challenged, and auditable recommendation.","textChars":103,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":3,"text":"LINEAR ASSISTANT","textPreview":"LINEAR ASSISTANT","textChars":16,"textLines":1,"bbox":[56,188,250,24]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":3,"text":"User","textPreview":"User","textChars":4,"textLines":1,"bbox":[56,231,140,66]}
+{"kind":"shape","id":"sh/knih4byh","slide":3,"bbox":[210,262,64,4]}
+{"kind":"shape","id":"sh/val87ed8","slide":3,"bbox":[270,256,18,16]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":3,"text":"One AI answer","textPreview":"One AI answer","textChars":13,"textLines":1,"bbox":[300,231,210,66]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":3,"text":"Fast — but unchallenged","textPreview":"Fast — but unchallenged","textChars":23,"textLines":1,"bbox":[300,312,210,28]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":3,"text":"AI BOARDROOM","textPreview":"AI BOARDROOM","textChars":12,"textLines":1,"bbox":[650,188,250,24]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":3,"text":"Strategic question","textPreview":"Strategic question","textChars":18,"textLines":1,"bbox":[650,231,200,66]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":3,"bbox":[864,262,58,4]}
+{"kind":"shape","id":"sh/4zidonyd","slide":3,"bbox":[918,256,18,16]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":3,"text":"Five experts","textPreview":"Five experts","textChars":12,"textLines":1,"bbox":[948,231,170,66]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":3,"bbox":[1128,262,52,4]}
+{"kind":"shape","id":"sh/fepkzupw","slide":3,"bbox":[1176,256,18,16]}
+{"kind":"textbox","id":"sh/83itgfml","slide":3,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[1170,234,60,60]}
+{"kind":"textbox","id":"sh/xobm58z2","slide":3,"text":"Evidence → Debate → Judge","textPreview":"Evidence → Debate → Judge","textChars":25,"textLines":1,"bbox":[675,312,470,28]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":3,"bbox":[70,410,210,150]}
+{"kind":"shape","id":"sh/s72x4nap","slide":3,"bbox":[89,431,18,18]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":3,"text":"FINANCE","textPreview":"FINANCE","textChars":7,"textLines":1,"bbox":[118,424,145,28]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":3,"text":"Revenue, margin, investment","textPreview":"Revenue, margin, investment","textChars":27,"textLines":1,"bbox":[88,465,174,64]}
+{"kind":"shape","id":"sh/h4byhgn2","slide":3,"bbox":[306,410,210,150]}
+{"kind":"shape","id":"sh/sji5snel","slide":3,"bbox":[325,431,18,18]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":3,"text":"CUSTOMER","textPreview":"CUSTOMER","textChars":8,"textLines":1,"bbox":[354,424,145,28]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":3,"text":"Demand, loyalty, adoption","textPreview":"Demand, loyalty, adoption","textChars":25,"textLines":1,"bbox":[324,465,174,64]}
+{"kind":"shape","id":"sh/hgn29gr2","slide":3,"bbox":[542,410,210,150]}
+{"kind":"shape","id":"sh/svu9knih","slide":3,"bbox":[561,431,18,18]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":3,"text":"MARKET","textPreview":"MARKET","textChars":6,"textLines":1,"bbox":[590,424,145,28]}
+{"kind":"textbox","id":"sh/val87ed8","slide":3,"text":"Competition and retaliation","textPreview":"Competition and retaliation","textChars":27,"textLines":1,"bbox":[560,465,174,64]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":3,"bbox":[778,410,210,150]}
+{"kind":"shape","id":"sh/dcbulwva","slide":3,"bbox":[797,431,18,18]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":3,"text":"OPERATIONS","textPreview":"OPERATIONS","textChars":10,"textLines":1,"bbox":[826,424,145,28]}
+{"kind":"textbox","id":"sh/vixczed8","slide":3,"text":"Capacity and execution","textPreview":"Capacity and execution","textChars":22,"textLines":1,"bbox":[796,465,174,64]}
+{"kind":"shape","id":"sh/k3q5o7qp","slide":3,"bbox":[1014,410,210,150]}
+{"kind":"shape","id":"sh/donyd0z6","slide":3,"bbox":[1033,431,18,18]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":3,"text":"RISK","textPreview":"RISK","textChars":4,"textLines":1,"bbox":[1062,424,145,28]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":3,"text":"Regulation and downside","textPreview":"Regulation and downside","textChars":23,"textLines":1,"bbox":[1032,465,174,64]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":3,"text":"STRATEGY JUDGE","textPreview":"STRATEGY JUDGE","textChars":14,"textLines":1,"bbox":[443,593,394,54]}
+{"kind":"textbox","id":"sh/61032lsz","slide":3,"text":"AI Boardroom | Hackathon submission","textPreview":"AI Boardroom | Hackathon submission","textChars":35,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/4kffzu","slide":3,"text":""}
+{"kind":"slide","id":"sl/v0b45y","slide":4,"title":"PRODUCT WORKFLOW","textShapes":30}
+{"kind":"shape","id":"sh/cbulwval","slide":4,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/nqxs72x4","slide":4,"text":"PRODUCT WORKFLOW","textPreview":"PRODUCT WORKFLOW","textChars":16,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/u54zidon","slide":4,"text":"Six controlled stages turn public evidence into a decision","textPreview":"Six controlled stages turn public evidence into a decision","textChars":58,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/5kb6xkf6","slide":4,"text":"Two human checkpoints prevent the system from researching the wrong company or debating weak evidence.","textPreview":"Two human checkpoints prevent the system from researching the wrong company or debating weak evidence.","textChars":102,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/czed8v6p","slide":4,"bbox":[210,284,30,4]}
+{"kind":"shape","id":"sh/neloj2t8","slide":4,"bbox":[236,278,18,16]}
+{"kind":"shape","id":"sh/ytsvu9kn","slide":4,"bbox":[56,207,164,190]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":4,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[71,223,34,34]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":4,"text":"Resolve","textPreview":"Resolve","textChars":7,"textLines":1,"bbox":[76,268,124,38]}
+{"kind":"textbox","id":"sh/u54zidon","slide":4,"text":"Confirm legal name,\nticker and website","textPreview":"Confirm legal name, | ticker and website","textChars":38,"textLines":2,"bbox":[70,316,136,64]}
+{"kind":"shape","id":"sh/nqxs72x4","slide":4,"bbox":[404,284,30,4]}
+{"kind":"shape","id":"sh/cbulwval","slide":4,"bbox":[430,278,18,16]}
+{"kind":"shape","id":"sh/5sneloj2","slide":4,"bbox":[250,207,164,190]}
+{"kind":"textbox","id":"sh/ytsvu9kn","slide":4,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[265,223,34,34]}
+{"kind":"textbox","id":"sh/neloj2t8","slide":4,"text":"Research","textPreview":"Research","textChars":8,"textLines":1,"bbox":[270,268,124,38]}
+{"kind":"textbox","id":"sh/czed8v6p","slide":4,"text":"Search and scrape\n12–18 sources","textPreview":"Search and scrape | 12–18 sources","textChars":31,"textLines":2,"bbox":[264,316,136,64]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":4,"bbox":[598,284,30,4]}
+{"kind":"shape","id":"sh/yhgn29gr","slide":4,"bbox":[624,278,18,16]}
+{"kind":"shape","id":"sh/n29gr2p8","slide":4,"bbox":[444,207,164,190]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":4,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[459,223,34,34]}
+{"kind":"textbox","id":"sh/qd4vmtwr","slide":4,"text":"Review","textPreview":"Review","textChars":6,"textLines":1,"bbox":[464,268,124,38]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":4,"text":"Approve sources and\nsupply assumptions","textPreview":"Approve sources and | supply assumptions","textChars":38,"textLines":2,"bbox":[458,316,136,64]}
+{"kind":"shape","id":"sh/8jqh0fep","slide":4,"bbox":[792,284,30,4]}
+{"kind":"shape","id":"sh/fa9w3m94","slide":4,"bbox":[818,278,18,16]}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":4,"bbox":[638,207,164,190]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":4,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[653,223,34,34]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":4,"text":"Analyze","textPreview":"Analyze","textChars":7,"textLines":1,"bbox":[658,268,124,38]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":4,"text":"Five experts score\nthree alternatives","textPreview":"Five experts score | three alternatives","textChars":37,"textLines":2,"bbox":[652,316,136,64]}
+{"kind":"shape","id":"sh/qtcj6tov","slide":4,"bbox":[986,284,30,4]}
+{"kind":"shape","id":"sh/kb6xkf6d","slide":4,"bbox":[1012,278,18,16]}
+{"kind":"shape","id":"sh/9w3m94fu","slide":4,"bbox":[832,207,164,190]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":4,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[847,223,34,34]}
+{"kind":"textbox","id":"sh/rqd4vmtw","slide":4,"text":"Debate","textPreview":"Debate","textChars":6,"textLines":1,"bbox":[852,268,124,38]}
+{"kind":"textbox","id":"sh/kzupwb2h","slide":4,"text":"Challenge the top\ncontradictions","textPreview":"Challenge the top | contradictions","textChars":32,"textLines":2,"bbox":[846,316,136,64]}
+{"kind":"shape","id":"sh/9knih4by","slide":4,"bbox":[1026,207,164,190]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":4,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[1041,223,34,34]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":4,"text":"Decide","textPreview":"Decide","textChars":6,"textLines":1,"bbox":[1046,268,124,38]}
+{"kind":"textbox","id":"sh/gvy90je9","slide":4,"text":"Rank options and\nrecord human action","textPreview":"Rank options and | record human action","textChars":36,"textLines":2,"bbox":[1040,316,136,64]}
+{"kind":"shape","id":"sh/9gr2p8nq","slide":4,"bbox":[56,447,1168,150]}
+{"kind":"textbox","id":"sh/54zidony","slide":4,"text":"THE CONTROL LOOP","textPreview":"THE CONTROL LOOP","textChars":16,"textLines":1,"bbox":[82,466,220,24]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":4,"text":"Identity checkpoint","textPreview":"Identity checkpoint","textChars":19,"textLines":1,"bbox":[82,513,190,28]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":4,"text":"prevents wrong-company research","textPreview":"prevents wrong-company research","textChars":31,"textLines":1,"bbox":[82,543,220,30]}
+{"kind":"shape","id":"sh/udg7adsj","slide":4,"bbox":[320,537,88,4]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":4,"bbox":[404,531,18,16]}
+{"kind":"textbox","id":"sh/cvixczed","slide":4,"text":"Evidence checkpoint","textPreview":"Evidence checkpoint","textChars":19,"textLines":1,"bbox":[443,513,190,28]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":4,"text":"freezes facts before debate","textPreview":"freezes facts before debate","textChars":27,"textLines":1,"bbox":[443,543,220,30]}
+{"kind":"shape","id":"sh/upwb2hwf","slide":4,"bbox":[682,537,88,4]}
+{"kind":"shape","id":"sh/1orytsvu","slide":4,"bbox":[766,531,18,16]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":4,"text":"Executive checkpoint","textPreview":"Executive checkpoint","textChars":20,"textLines":1,"bbox":[805,513,200,28]}
+{"kind":"textbox","id":"sh/qxs72x4n","slide":4,"text":"keeps accountability human","textPreview":"keeps accountability human","textChars":26,"textLines":1,"bbox":[805,543,240,30]}
+{"kind":"textbox","id":"sh/fil0rqd4","slide":4,"text":"AI Boardroom | Hackathon submission","textPreview":"AI Boardroom | Hackathon submission","textChars":35,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/83itgfml","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/v0b45y","slide":4,"text":""}
+{"kind":"slide","id":"sl/l0cuo3","slide":5,"title":"WHY IT IS DIFFERENT","textShapes":24}
+{"kind":"shape","id":"sh/4nap4r65","slide":5,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":5,"text":"WHY IT IS DIFFERENT","textPreview":"WHY IT IS DIFFERENT","textChars":19,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":5,"text":"The debate is the product — not decorative agent chatter","textPreview":"The debate is the product — not decorative agent chatter","textChars":56,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":5,"text":"Every challenge operates on one frozen evidence bundle, so disagreement remains traceable.","textPreview":"Every challenge operates on one frozen evidence bundle, so disagreement remains traceable.","textChars":90,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/4byhgn29","slide":5,"bbox":[56,190,540,410]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":5,"text":"ORDINARY MULTI-AGENT DEMO","textPreview":"ORDINARY MULTI-AGENT DEMO","textChars":25,"textLines":1,"bbox":[86,215,450,28]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":5,"text":"×","textPreview":"×","textChars":1,"textLines":1,"bbox":[83,275,22,22]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":5,"text":"Agents browse independently","textPreview":"Agents browse independently","textChars":27,"textLines":1,"bbox":[118,268,420,44]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":5,"text":"×","textPreview":"×","textChars":1,"textLines":1,"bbox":[83,342,22,22]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":5,"text":"Facts change mid-conversation","textPreview":"Facts change mid-conversation","textChars":29,"textLines":1,"bbox":[118,335,420,44]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":5,"text":"×","textPreview":"×","textChars":1,"textLines":1,"bbox":[83,409,22,22]}
+{"kind":"textbox","id":"sh/sji5snel","slide":5,"text":"Parallel reports rarely conflict","textPreview":"Parallel reports rarely conflict","textChars":32,"textLines":1,"bbox":[118,402,420,44]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":5,"text":"×","textPreview":"×","textChars":1,"textLines":1,"bbox":[83,476,22,22]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":5,"text":"Final answer hides weighting","textPreview":"Final answer hides weighting","textChars":28,"textLines":1,"bbox":[118,469,420,44]}
+{"kind":"shape","id":"sh/3m94fu18","slide":5,"bbox":[628,190,596,410]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":5,"text":"AI BOARDROOM","textPreview":"AI BOARDROOM","textChars":12,"textLines":1,"bbox":[658,215,450,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":5,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[659,275,22,22]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":5,"text":"Research once; freeze the evidence","textPreview":"Research once; freeze the evidence","textChars":34,"textLines":1,"bbox":[696,268,475,44]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":5,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[659,342,22,22]}
+{"kind":"textbox","id":"sh/val87ed8","slide":5,"text":"Detect opposing scores automatically","textPreview":"Detect opposing scores automatically","textChars":36,"textLines":1,"bbox":[696,335,475,44]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":5,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[659,409,22,22]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":5,"text":"Debate the highest-impact contradictions","textPreview":"Debate the highest-impact contradictions","textChars":40,"textLines":1,"bbox":[696,402,475,44]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":5,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[659,476,22,22]}
+{"kind":"textbox","id":"sh/vixczed8","slide":5,"text":"Expose confidence, citations and weights","textPreview":"Expose confidence, citations and weights","textChars":40,"textLines":1,"bbox":[696,469,475,44]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":5,"text":"Result: the recommendation visibly changes when an expert concedes a weak assumption.","textPreview":"Result: the recommendation visibly changes when an expert concedes a weak assumption.","textChars":85,"textLines":1,"bbox":[658,531,536,46]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":5,"text":"AI Boardroom | Hackathon submission","textPreview":"AI Boardroom | Hackathon submission","textChars":35,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/l0cuo3","slide":5,"text":""}
+{"kind":"slide","id":"sl/a7q2hu","slide":6,"title":"LIVE CASE STUDY","textShapes":26}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":6,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":6,"text":"LIVE CASE STUDY","textPreview":"LIVE CASE STUDY","textChars":15,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":6,"text":"Should NVIDIA launch a managed AI agent platform for mid-market companies?","textPreview":"Should NVIDIA launch a managed AI agent platform for mid-market companies?","textChars":74,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":6,"text":"A real web-researched product-launch simulation executed against the working MVP.","textPreview":"A real web-researched product-launch simulation executed against the working MVP.","textChars":81,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/m1cfa9w3","slide":6,"bbox":[56,190,456,400]}
+{"kind":"textbox","id":"sh/tsvu9kni","slide":6,"text":"BOARD MEMO","textPreview":"BOARD MEMO","textChars":10,"textLines":1,"bbox":[84,218,180,24]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":6,"text":"Company","textPreview":"Company","textChars":7,"textLines":1,"bbox":[84,270,100,24]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":6,"text":"NVIDIA Corporation","textPreview":"NVIDIA Corporation","textChars":18,"textLines":1,"bbox":[84,294,340,34]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":6,"text":"Decision template","textPreview":"Decision template","textChars":17,"textLines":1,"bbox":[84,358,140,24]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":6,"text":"Product launch","textPreview":"Product launch","textChars":14,"textLines":1,"bbox":[84,382,280,30]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":6,"text":"Target segment","textPreview":"Target segment","textChars":14,"textLines":1,"bbox":[84,440,140,24]}
+{"kind":"textbox","id":"sh/61032lsz","slide":6,"text":"Mid-market companies","textPreview":"Mid-market companies","textChars":20,"textLines":1,"bbox":[84,464,300,30]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":6,"text":"PUBLIC WEB + APPROVED ASSUMPTIONS","textPreview":"PUBLIC WEB + APPROVED ASSUMPTIONS","textChars":33,"textLines":1,"bbox":[84,526,305,28]}
+{"kind":"shape","id":"sh/oj2t83it","slide":6,"bbox":[560,190,664,112]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":6,"text":"DELAY","textPreview":"DELAY","textChars":5,"textLines":1,"bbox":[590,208,280,28]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":6,"text":"Gather more evidence","textPreview":"Gather more evidence","textChars":20,"textLines":1,"bbox":[590,242,300,30]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":6,"text":"8.24","textPreview":"8.24","textChars":4,"textLines":1,"bbox":[1020,208,150,60]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":6,"text":"weighted score","textPreview":"weighted score","textChars":14,"textLines":1,"bbox":[1020,264,150,18]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":6,"bbox":[560,327,664,112]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":6,"text":"LIMITED LAUNCH","textPreview":"LIMITED LAUNCH","textChars":14,"textLines":1,"bbox":[590,345,280,28]}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":6,"text":"Controlled cohort","textPreview":"Controlled cohort","textChars":17,"textLines":1,"bbox":[590,379,300,30]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":6,"text":"27.55","textPreview":"27.55","textChars":5,"textLines":1,"bbox":[1020,345,150,60]}
+{"kind":"textbox","id":"sh/ulwval87","slide":6,"text":"weighted score","textPreview":"weighted score","textChars":14,"textLines":1,"bbox":[1020,401,150,18]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":6,"text":"RECOMMENDED","textPreview":"RECOMMENDED","textChars":11,"textLines":1,"bbox":[858,347,132,28]}
+{"kind":"shape","id":"sh/c3ylc7u5","slide":6,"bbox":[560,464,664,112]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":6,"text":"FULL LAUNCH","textPreview":"FULL LAUNCH","textChars":11,"textLines":1,"bbox":[590,482,280,28]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":6,"text":"Broad market entry","textPreview":"Broad market entry","textChars":18,"textLines":1,"bbox":[590,516,300,30]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":6,"text":"6.54","textPreview":"6.54","textChars":4,"textLines":1,"bbox":[1020,482,150,60]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":6,"text":"weighted score","textPreview":"weighted score","textChars":14,"textLines":1,"bbox":[1020,538,150,18]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":6,"text":"Verified live run: June 19, 2026","textPreview":"Verified live run: June 19, 2026","textChars":32,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/a7q2hu","slide":6,"text":""}
+{"kind":"slide","id":"sl/osychn","slide":7,"title":"RESULTS","textShapes":18}
+{"kind":"shape","id":"sh/upwb2hwf","slide":7,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":7,"text":"RESULTS","textPreview":"RESULTS","textChars":7,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/cvixczed","slide":7,"text":"One run produced an auditable recommendation in under three minutes","textPreview":"One run produced an auditable recommendation in under three minutes","textChars":67,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":7,"text":"The complete flow used live Firecrawl research and five successful NVIDIA NIM expert responses.","textPreview":"The complete flow used live Firecrawl research and five successful NVIDIA NIM expert responses.","textChars":95,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/udg7adsj","slide":7,"bbox":[56,178,268,138]}
+{"kind":"textbox","id":"sh/54zidony","slide":7,"text":"15","textPreview":"15","textChars":2,"textLines":1,"bbox":[76,194,228,62]}
+{"kind":"textbox","id":"sh/cj6tovah","slide":7,"text":"selected web sources","textPreview":"selected web sources","textChars":20,"textLines":1,"bbox":[76,259,228,36]}
+{"kind":"shape","id":"sh/judg7ads","slide":7,"bbox":[348,178,268,138]}
+{"kind":"textbox","id":"sh/u9knih4b","slide":7,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[368,194,228,62]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":7,"text":"grounded evidence claims","textPreview":"grounded evidence claims","textChars":24,"textLines":1,"bbox":[368,259,228,36]}
+{"kind":"shape","id":"sh/tsvu9kni","slide":7,"bbox":[640,178,268,138]}
+{"kind":"textbox","id":"sh/m1cfa9w3","slide":7,"text":"5 / 5","textPreview":"5 / 5","textChars":5,"textLines":1,"bbox":[660,194,228,62]}
+{"kind":"textbox","id":"sh/bm58z25k","slide":7,"text":"NVIDIA NIM agents completed","textPreview":"NVIDIA NIM agents completed","textChars":27,"textLines":1,"bbox":[660,259,228,36]}
+{"kind":"shape","id":"sh/4vmtwra5","slide":7,"bbox":[932,178,268,138]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":7,"text":"85.8 s","textPreview":"85.8 s","textChars":6,"textLines":1,"bbox":[952,194,228,62]}
+{"kind":"textbox","id":"sh/mp0bi9s3","slide":7,"text":"analysis + debate + synthesis","textPreview":"analysis + debate + synthesis","textChars":29,"textLines":1,"bbox":[952,259,228,36]}
+{"kind":"shape","id":"sh/bat47y1k","slide":7,"bbox":[56,353,720,270]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":7,"text":"OPTION SCORECARD","textPreview":"OPTION SCORECARD","textChars":16,"textLines":1,"bbox":[82,372,260,24]}
+{"kind":"shape","id":"sh/xs72x4na","slide":7,"bbox":[810,353,414,270]}
+{"kind":"textbox","id":"sh/87ed8bat","slide":7,"text":"FINAL OUTCOME","textPreview":"FINAL OUTCOME","textChars":13,"textLines":1,"bbox":[840,376,220,24]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":7,"text":"LIMITED\nLAUNCH","textPreview":"LIMITED | LAUNCH","textChars":14,"textLines":2,"bbox":[840,410,330,92]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":7,"text":"Conditional recommendation","textPreview":"Conditional recommendation","textChars":26,"textLines":1,"bbox":[840,507,300,28]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":7,"text":"Pilot with adoption, support-load and unit-economics stop conditions.","textPreview":"Pilot with adoption, support-load and unit-economics stop conditions.","textChars":69,"textLines":1,"bbox":[840,545,330,56]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":7,"text":"Metrics from verified live run ID 7994086…","textPreview":"Metrics from verified live run ID 7994086…","textChars":42,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"chart","id":"ch/1kre1w7m","slide":7,"name":"","chartType":"bar","bbox":[82,408,650,180]}
+{"kind":"notes","id":"nt/osychn","slide":7,"text":""}
+{"kind":"slide","id":"sl/g46sir","slide":8,"title":"TECHNICAL ARCHITECTURE","textShapes":23}
+{"kind":"shape","id":"sh/vu9knih4","slide":8,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":8,"text":"TECHNICAL ARCHITECTURE","textPreview":"TECHNICAL ARCHITECTURE","textChars":22,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/d0z61032","slide":8,"text":"NVIDIA reasoning sits inside a typed, observable workflow","textPreview":"NVIDIA reasoning sits inside a typed, observable workflow","textChars":57,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":8,"text":"Research, calculation, debate and persistence remain separate — making the system testable and replaceable.","textPreview":"Research, calculation, debate and persistence remain separate — making the system testable and replaceable.","textChars":107,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/v6psfil0","slide":8,"bbox":[56,184,760,94]}
+{"kind":"textbox","id":"sh/knih4byh","slide":8,"text":"EXPERIENCE","textPreview":"EXPERIENCE","textChars":10,"textLines":1,"bbox":[76,204,160,54]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":8,"text":"React + TypeScript\nGuided dashboard · live SSE timeline","textPreview":"React + TypeScript | Guided dashboard · live SSE timeline","textChars":55,"textLines":2,"bbox":[265,196,510,70]}
+{"kind":"shape","id":"sh/6psfil0r","slide":8,"bbox":[56,298,760,94]}
+{"kind":"textbox","id":"sh/val87ed8","slide":8,"text":"ORCHESTRATION","textPreview":"ORCHESTRATION","textChars":13,"textLines":1,"bbox":[76,318,160,54]}
+{"kind":"textbox","id":"sh/judg7ads","slide":8,"text":"FastAPI + Pydantic\nTyped workflow · retries · schema validation","textPreview":"FastAPI + Pydantic | Typed workflow · retries · schema validation","textChars":63,"textLines":2,"bbox":[265,310,510,70]}
+{"kind":"shape","id":"sh/u9knih4b","slide":8,"bbox":[56,412,760,94]}
+{"kind":"textbox","id":"sh/1032lszq","slide":8,"text":"INTELLIGENCE","textPreview":"INTELLIGENCE","textChars":12,"textLines":1,"bbox":[76,432,160,54]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":8,"text":"NVIDIA NIM\nNemotron Super 49B · five experts · Strategy judge","textPreview":"NVIDIA NIM | Nemotron Super 49B · five experts · Strategy judge","textChars":61,"textLines":2,"bbox":[265,424,510,70]}
+{"kind":"shape","id":"sh/jm1cfa9w","slide":8,"bbox":[56,526,760,94]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":8,"text":"EVIDENCE","textPreview":"EVIDENCE","textChars":8,"textLines":1,"bbox":[76,546,160,54]}
+{"kind":"textbox","id":"sh/1orytsvu","slide":8,"text":"Firecrawl + deterministic calculators\nSearch · scrape · citations · scenario math","textPreview":"Firecrawl + deterministic calculators | Search · scrape · citations · scenario math","textChars":81,"textLines":2,"bbox":[265,538,510,70]}
+{"kind":"shape","id":"sh/c7u54zid","slide":8,"bbox":[866,184,358,410]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":8,"text":"RUN STATE","textPreview":"RUN STATE","textChars":9,"textLines":1,"bbox":[896,208,180,24]}
+{"kind":"shape","id":"sh/upwb2hwf","slide":8,"bbox":[895,260,18,18]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"SQLite","textPreview":"SQLite","textChars":6,"textLines":1,"bbox":[926,252,230,28]}
+{"kind":"textbox","id":"sh/val87ed8","slide":8,"text":"Research snapshot + decisions","textPreview":"Research snapshot + decisions","textChars":29,"textLines":1,"bbox":[926,280,250,34]}
+{"kind":"shape","id":"sh/kre1w7mp","slide":8,"bbox":[895,338,18,18]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":8,"text":"Frozen bundle","textPreview":"Frozen bundle","textChars":13,"textLines":1,"bbox":[926,330,230,28]}
+{"kind":"textbox","id":"sh/2x4nap4r","slide":8,"text":"Sources cannot change during debate","textPreview":"Sources cannot change during debate","textChars":35,"textLines":1,"bbox":[926,358,250,34]}
+{"kind":"shape","id":"sh/vixczed8","slide":8,"bbox":[895,416,18,18]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":8,"text":"Telemetry","textPreview":"Telemetry","textChars":9,"textLines":1,"bbox":[926,408,230,28]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":8,"text":"Latency, provider, status and failures","textPreview":"Latency, provider, status and failures","textChars":38,"textLines":1,"bbox":[926,436,250,34]}
+{"kind":"shape","id":"sh/29gr2p8n","slide":8,"bbox":[895,494,18,18]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":8,"text":"Optional NeMo","textPreview":"Optional NeMo","textChars":13,"textLines":1,"bbox":[926,486,230,28]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":8,"text":"NVIDIA Agent Toolkit integration path","textPreview":"NVIDIA Agent Toolkit integration path","textChars":37,"textLines":1,"bbox":[926,514,250,34]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":8,"text":"Docker Compose","textPreview":"Docker Compose","textChars":14,"textLines":1,"bbox":[896,548,298,38]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":8,"text":"Stack: project source, NVIDIA NIM, Firecrawl","textPreview":"Stack: project source, NVIDIA NIM, Firecrawl","textChars":44,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/g46sir","slide":8,"text":""}
+{"kind":"slide","id":"sl/gm80pk","slide":9,"title":"TRUST BY DESIGN","textShapes":24}
+{"kind":"shape","id":"sh/xs72x4na","slide":9,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":9,"text":"TRUST BY DESIGN","textPreview":"TRUST BY DESIGN","textChars":15,"textLines":1,"bbox":[56,32,600,24]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":9,"text":"The system knows when public data is not enough","textPreview":"The system knows when public data is not enough","textChars":47,"textLines":1,"bbox":[56,61,1168,58]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":9,"text":"A strategic simulator must expose uncertainty rather than manufacture confidence.","textPreview":"A strategic simulator must expose uncertainty rather than manufacture confidence.","textChars":81,"textLines":1,"bbox":[56,119,1120,38]}
+{"kind":"shape","id":"sh/1gvy90je","slide":9,"bbox":[56,180,552,116]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[76,200,28,28]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":9,"text":"SOURCE QUALITY","textPreview":"SOURCE QUALITY","textChars":14,"textLines":1,"bbox":[114,198,450,30]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":9,"text":"Official filings and company sources rank above secondary reporting.","textPreview":"Official filings and company sources rank above secondary reporting.","textChars":68,"textLines":1,"bbox":[80,236,504,48]}
+{"kind":"shape","id":"sh/xczed8v6","slide":9,"bbox":[640,180,552,116]}
+{"kind":"textbox","id":"sh/donyd0z6","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[660,200,28,28]}
+{"kind":"textbox","id":"sh/k3q5o7qp","slide":9,"text":"PROMPT INJECTION","textPreview":"PROMPT INJECTION","textChars":16,"textLines":1,"bbox":[698,198,450,30]}
+{"kind":"textbox","id":"sh/vixczed8","slide":9,"text":"Web content is sanitized and treated only as untrusted evidence.","textPreview":"Web content is sanitized and treated only as untrusted evidence.","textChars":64,"textLines":1,"bbox":[664,236,504,48]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":9,"bbox":[56,324,552,116]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[76,344,28,28]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":9,"text":"MISSING DATA","textPreview":"MISSING DATA","textChars":12,"textLines":1,"bbox":[114,342,450,30]}
+{"kind":"textbox","id":"sh/val87ed8","slide":9,"text":"Private metrics trigger assumptions or a clearly labeled qualitative mode.","textPreview":"Private metrics trigger assumptions or a clearly labeled qualitative mode.","textChars":74,"textLines":1,"bbox":[80,380,504,48]}
+{"kind":"shape","id":"sh/6psfil0r","slide":9,"bbox":[640,324,552,116]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[660,344,28,28]}
+{"kind":"textbox","id":"sh/knih4byh","slide":9,"text":"CITATION LOCK","textPreview":"CITATION LOCK","textChars":13,"textLines":1,"bbox":[698,342,450,30]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":9,"text":"Agents may cite only claims inside the frozen research bundle.","textPreview":"Agents may cite only claims inside the frozen research bundle.","textChars":62,"textLines":1,"bbox":[664,380,504,48]}
+{"kind":"shape","id":"sh/p4r65wju","slide":9,"bbox":[56,468,552,116]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[76,488,28,28]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":9,"text":"MODEL RESILIENCE","textPreview":"MODEL RESILIENCE","textChars":16,"textLines":1,"bbox":[114,486,450,30]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":9,"text":"Retries, timeout controls and deterministic fallback preserve the demo.","textPreview":"Retries, timeout controls and deterministic fallback preserve the demo.","textChars":71,"textLines":1,"bbox":[80,524,504,48]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":9,"bbox":[640,468,552,116]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":9,"text":"✓","textPreview":"✓","textChars":1,"textLines":1,"bbox":[660,488,28,28]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":9,"text":"HUMAN AUTHORITY","textPreview":"HUMAN AUTHORITY","textChars":15,"textLines":1,"bbox":[698,486,450,30]}
+{"kind":"textbox","id":"sh/0z61032l","slide":9,"text":"The executive accepts, rejects or conditions the recommendation.","textPreview":"The executive accepts, rejects or conditions the recommendation.","textChars":64,"textLines":1,"bbox":[664,524,504,48]}
+{"kind":"textbox","id":"sh/pkzupwb2","slide":9,"text":"Decision support — never autonomous business execution.","textPreview":"Decision support — never autonomous business execution.","textChars":55,"textLines":1,"bbox":[300,620,680,42]}
+{"kind":"textbox","id":"sh/je9cvixc","slide":9,"text":"AI Boardroom | Hackathon submission","textPreview":"AI Boardroom | Hackathon submission","textChars":35,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/qtcj6tov","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/gm80pk","slide":9,"text":""}
+{"kind":"slide","id":"sl/cszt7g","slide":10,"title":"IMPACT + ROADMAP","textShapes":14}
+{"kind":"shape","id":"sh/svu9knih","slide":10,"bbox":[0,0,1280,8]}
+{"kind":"textbox","id":"sh/za1gvy90","slide":10,"text":"IMPACT + ROADMAP","textPreview":"IMPACT + ROADMAP","textChars":16,"textLines":1,"bbox":[56,42,180,28]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":10,"text":"From weeks of coordination\nto minutes of informed challenge.","textPreview":"From weeks of coordination | to minutes of informed challenge.","textChars":60,"textLines":2,"bbox":[56,102,760,126]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":10,"text":"AI Boardroom makes strategic friction visible before the organization pays for it.","textPreview":"AI Boardroom makes strategic friction visible before the organization pays for it.","textChars":82,"textLines":1,"bbox":[56,243,690,60]}
+{"kind":"shape","id":"sh/s36hcrmh","slide":10,"bbox":[56,348,286,190]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":10,"text":"NOW","textPreview":"NOW","textChars":3,"textLines":1,"bbox":[78,366,150,28]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":10,"text":"3 decision templates\nPublic-company research\nHuman approval","textPreview":"3 decision templates | Public-company research | Human approval","textChars":59,"textLines":3,"bbox":[78,408,242,94]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":10,"bbox":[346,441,14,4]}
+{"kind":"shape","id":"sh/s72x4nap","slide":10,"bbox":[356,435,18,16]}
+{"kind":"shape","id":"sh/idonyd0z","slide":10,"bbox":[374,348,286,190]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":10,"text":"NEXT","textPreview":"NEXT","textChars":4,"textLines":1,"bbox":[396,366,150,28]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":10,"text":"Private document upload\nEnterprise connectors\nEditable score weights","textPreview":"Private document upload | Enterprise connectors | Editable score weights","textChars":68,"textLines":3,"bbox":[396,408,242,94]}
+{"kind":"shape","id":"sh/t47y1kre","slide":10,"bbox":[664,441,14,4]}
+{"kind":"shape","id":"sh/il0rqd4v","slide":10,"bbox":[674,435,18,16]}
+{"kind":"shape","id":"sh/b6xkf6dc","slide":10,"bbox":[692,348,286,190]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":10,"text":"SCALE","textPreview":"SCALE","textChars":5,"textLines":1,"bbox":[714,366,150,28]}
+{"kind":"textbox","id":"sh/tcj6tova","slide":10,"text":"Decision memory\nEvaluation benchmarks\nPortfolio simulation","textPreview":"Decision memory | Evaluation benchmarks | Portfolio simulation","textChars":58,"textLines":3,"bbox":[714,408,242,94]}
+{"kind":"shape","id":"sh/ixczed8v","slide":10,"bbox":[1000,348,224,190]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":10,"text":"THE ASK","textPreview":"THE ASK","textChars":7,"textLines":1,"bbox":[1024,368,170,24]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":10,"text":"Back the platform that turns evidence into executive foresight.","textPreview":"Back the platform that turns evidence into executive foresight.","textChars":63,"textLines":1,"bbox":[1024,406,176,104]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":10,"text":"AI BOARDROOM","textPreview":"AI BOARDROOM","textChars":12,"textLines":1,"bbox":[56,585,1168,58]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":10,"text":"Sources: project implementation, verified live run, NVIDIA and Firecrawl docs","textPreview":"Sources: project implementation, verified live run, NVIDIA and Firecrawl docs","textChars":77,"textLines":1,"bbox":[56,681,940,18]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1160,677,64,22]}
+{"kind":"notes","id":"nt/cszt7g","slide":10,"text":""}

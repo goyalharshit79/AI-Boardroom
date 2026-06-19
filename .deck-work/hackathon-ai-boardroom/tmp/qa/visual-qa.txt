@@ -1,0 +1,29 @@
+Mechanical
+- PPTX exists and is non-empty: PASS
+- Expected slide count: 10
+- Every final slide rendered: PASS
+- Contact sheet reviewed: PASS
+- Layout JSON generated for every slide: PASS
+- Fonts: Aptos Display + Aptos
+- slide-plan.txt reviewed: PASS
+- source-notes.txt reviewed: PASS
+
+Deck-level
+- Title-only storyline: PASS
+- Consistent grid, palette, footer and page markers: PASS
+- Layout rhythm varies across problem, workflow, comparison, case study, results, architecture and roadmap: PASS
+- Sources and verified-run metrics are identified in footers and source notes: PASS
+
+Slide-level
+- No visible clipping or overflow: PASS
+- No low-contrast critical text: PASS
+- Card padding and hierarchy: PASS
+- Editable native shapes, text and chart: PASS
+
+Issue ledger
+- Architecture evidence layer touched footer in first render; layer stack compressed and rerendered: FIXED
+- Artifact-tool montage exported only the first slide; a separate ten-slide contact sheet was generated and reviewed: ACCEPTED RUNTIME CAVEAT
+
+Final decision
+- PASS
+- Remaining compromise: No application screenshot was used because the available user screenshot showed a failed historical run. The deck uses editable native diagrams instead.
