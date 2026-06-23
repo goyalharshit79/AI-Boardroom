@@ -78,6 +78,7 @@ export interface Assessment {
   confidence: number;
   evidence_quality: number;
   metrics: Record<string, number | string | null>;
+  rationale: string;
   assumptions: string[];
   evidence_ids: string[];
   risks: string[];

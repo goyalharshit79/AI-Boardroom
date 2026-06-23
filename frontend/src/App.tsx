@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
+import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import {
   Activity, ArrowRight, BarChart3, BookOpen, Bot, Building2, Check, ChevronDown,
   CircleAlert, Clock3, ExternalLink, FileSearch, Gavel, Globe2,
@@ -12,6 +14,10 @@ import {
 import type {
   Analysis, Assessment, CompanyIdentity, Simulation, Template,
 } from "./types";
+
+function Markdown({ text }: { text: string }) {
+  return <div className="markdown"><ReactMarkdown remarkPlugins={[remarkGfm]}>{text}</ReactMarkdown></div>;
+}
 
 const AGENT_META: Record<string, { short: string; color: string }> = {
   finance: { short: "Finance", color: "#7ee787" },
@@ -209,7 +215,7 @@ function ExpertCard({ analysis, simulation }: { analysis: Analysis; simulation: 
       <div className="ten-view"><small>Prefers {option?.label}</small><ScorePill value={best.impact_score}/></div>
       <ChevronDown className={expanded ? "rotate" : ""} size={18}/>
     </button>
-    <p className="expert-summary">{analysis.summary}</p>
+    <div className="expert-summary"><Markdown text={analysis.summary}/></div>
     <EvidenceTags ids={best.evidence_ids} simulation={simulation}/>
     {expanded && <div className="assessment-table">{analysis.assessments.map(assessment =>
       <AssessmentRow key={assessment.option_id} assessment={assessment} simulation={simulation}/>)}</div>}
@@ -218,10 +224,13 @@ function ExpertCard({ analysis, simulation }: { analysis: Analysis; simulation: 
 
 function AssessmentRow({ assessment, simulation }: { assessment: Assessment; simulation: Simulation }) {
   const option = simulation.options.find(item => item.id === assessment.option_id);
-  return <div className="assessment-row generic">
-    <strong>{option?.label}</strong><ScorePill value={assessment.impact_score}/>
-    <span>{Math.round(assessment.confidence * 100)}% confidence</span>
-    <span>{Object.entries(assessment.metrics).slice(0, 2).map(([key, value]) => `${key.replaceAll("_", " ")}: ${formatMetric(key, value)}`).join(" - ") || "Qualitative assessment"}</span>
+  return <div className="assessment-block">
+    <div className="assessment-row generic">
+      <strong>{option?.label}</strong><ScorePill value={assessment.impact_score}/>
+      <span>{Math.round(assessment.confidence * 100)}% confidence</span>
+      <span>{Object.entries(assessment.metrics).slice(0, 2).map(([key, value]) => `${key.replaceAll("_", " ")}: ${formatMetric(key, value)}`).join(" - ") || "Qualitative assessment"}</span>
+    </div>
+    {assessment.rationale && <div className="assessment-rationale"><Markdown text={assessment.rationale}/></div>}
   </div>;
 }
 
@@ -233,9 +242,9 @@ function Debate({ simulation }: { simulation: Simulation }) {
       const rebuttal = simulation.rebuttals.find(item => item.challenge_id === challenge.id);
       return <article className="challenge-card" key={challenge.id}>
         <div className="challenge-top"><span className="topic">{challenge.topic}</span><span className="option-tag">{simulation.options.find(o => o.id === challenge.option_id)?.label}</span></div>
-        <div className="argument"><span className="speaker">{AGENT_META[challenge.target].short} position</span><p>{challenge.claim}</p></div>
-        <div className="argument counter"><span className="speaker">{AGENT_META[challenge.challenger].short} challenge</span><p>{challenge.counterclaim}</p></div>
-        {rebuttal && <div className="concession"><Scale size={18}/><div><strong>{rebuttal.position.toUpperCase()}</strong><p>{rebuttal.concession || rebuttal.response}</p></div></div>}
+        <div className="argument"><span className="speaker">{AGENT_META[challenge.target].short} position</span><Markdown text={challenge.claim}/></div>
+        <div className="argument counter"><span className="speaker">{AGENT_META[challenge.challenger].short} challenge</span><Markdown text={challenge.counterclaim}/></div>
+        {rebuttal && <div className="concession"><Scale size={18}/><div><strong>{rebuttal.position.toUpperCase()}</strong><Markdown text={rebuttal.concession || rebuttal.response}/></div></div>}
         <EvidenceTags ids={challenge.evidence_ids} simulation={simulation}/>
       </article>;
     })}</div>
@@ -247,7 +256,7 @@ function Scorecard({ simulation }: { simulation: Simulation }) {
   return <section className="card recommendation-card">
     <div className="recommendation-hero">
       <div className="gavel"><Gavel size={28}/></div>
-      <div><span className="eyebrow">Strategy recommendation</span><h2>{recommendation.recommended_option_label}</h2><p>{recommendation.rationale}</p></div>
+      <div><span className="eyebrow">Strategy recommendation</span><h2>{recommendation.recommended_option_label}</h2><Markdown text={recommendation.rationale}/></div>
       <span className={`strength ${recommendation.strength}`}>{recommendation.strength}</span>
     </div>
     {recommendation.qualitative && <div className="qualitative-banner"><CircleAlert size={17}/> Qualitative result: public data was insufficient for defensible financial projections.</div>}

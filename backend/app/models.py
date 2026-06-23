@@ -124,6 +124,7 @@ class OptionAssessment(BaseModel):
     confidence: float = Field(ge=0, le=1)
     evidence_quality: float = Field(ge=0, le=1)
     metrics: dict[str, float | str | None] = {}
+    rationale: str = Field(default="", max_length=600)
     assumptions: list[str] = []
     evidence_ids: list[str]
     risks: list[str]

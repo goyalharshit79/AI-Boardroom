@@ -10,3 +10,5 @@ dist/
 *.tsbuildinfo
 *-live.log
 *-live-err.log
+.venv/
+*.egg-info/

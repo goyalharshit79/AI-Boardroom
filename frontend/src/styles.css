@@ -102,9 +102,12 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 28px 70px; }
 .evidence-tags span, .evidence-tags a { color: #829b89; background: #0a140d; border: 1px solid var(--line); border-radius: 5px; padding: 3px 6px; font: 600 9px monospace; cursor: help; text-decoration: none; }
 .evidence-tags a:hover { color: var(--lime); border-color: rgba(118,185,0,.35); }
 .assessment-table { margin: 15px 0 0 50px; border-top: 1px solid var(--line); }
-.assessment-row { display: grid; grid-template-columns: 48px 52px 105px 1fr; gap: 9px; align-items: center; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.045); color: var(--muted); font-size: 11px; }
+.assessment-block { border-bottom: 1px solid rgba(255,255,255,.045); padding: 9px 0; }
+.assessment-row { display: grid; grid-template-columns: 48px 52px 105px 1fr; gap: 9px; align-items: center; color: var(--muted); font-size: 11px; }
+.assessment-block .assessment-row { border-bottom: 0; padding: 0; }
 .assessment-row.generic { grid-template-columns: minmax(150px, 1.2fr) 52px 105px 2fr; }
 .assessment-row strong { color: #e1ece4; }
+.assessment-rationale { color: #7e9286; font-size: 11px; line-height: 1.5; margin-top: 6px; }
 .expert-skeleton { border: 1px solid var(--line); border-radius: 14px; height: 96px; padding: 18px; display: grid; grid-template-columns: 38px 1fr; gap: 12px; background: rgba(14,24,18,.7); }
 .expert-skeleton span { border-radius: 10px; opacity: .4; grid-row: span 2; }.expert-skeleton i { display: block; background: linear-gradient(90deg, #15231a, #1d3023, #15231a); border-radius: 7px; animation: shimmer 1.6s infinite; }.expert-skeleton i:last-child { width: 70%; }
 
@@ -249,6 +252,17 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 28px 70px; }
 .qualitative-banner { color: var(--amber); display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); background: rgba(242,204,96,.04); padding: 11px 24px; font-size: 10px; }
 .failure-actions { display: flex; align-items: center; gap: 12px; justify-content: flex-end; }
 .failure-actions span { color: #7f9285; font-size: 10px; }
+
+.markdown p { margin: 0 0 8px; }
+.markdown p:last-child { margin-bottom: 0; }
+.markdown ul, .markdown ol { margin: 0 0 8px; padding-left: 18px; }
+.markdown li { margin: 3px 0; }
+.markdown strong { color: #eef6f1; font-weight: 700; }
+.markdown a { color: var(--lime); }
+.markdown code { background: rgba(255,255,255,.07); border-radius: 4px; padding: 1px 5px; font-size: .92em; }
+.markdown h1, .markdown h2, .markdown h3, .markdown h4 { font-family: Manrope, sans-serif; line-height: 1.3; margin: 12px 0 6px; }
+.markdown h1:first-child, .markdown h2:first-child, .markdown h3:first-child, .markdown h4:first-child { margin-top: 0; }
+.assessment-rationale .markdown p { margin: 0; }
 
 @media (max-width: 850px) {
   .intake-grid { grid-template-columns: 1fr 1fr; }.company-field { grid-column: 1 / -1; }
